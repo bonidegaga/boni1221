@@ -1,0 +1,140 @@
+body {
+  font-family: "Poppins", sans-serif;
+  margin: 0;
+  background: linear-gradient(to bottom right, #eef6ff, #dce9ff);
+  color: #333;
+}
+
+/* Header */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 60px;
+  background: #fff;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.logo {
+  color: #0a58ca;
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+nav a {
+  margin-left: 25px;
+  text-decoration: none;
+  color: #333;
+  font-weight: 500;
+}
+
+nav a:hover,
+nav a.active {
+  color: #0a58ca;
+}
+
+/* Education Section */
+.education-section {
+  text-align: center;
+  padding: 80px 20px;
+}
+
+.education-section h2 {
+  font-size: 2.5rem;
+  color: #0a58ca;
+  margin-bottom: 10px;
+}
+
+.education-section .intro {
+  max-width: 600px;
+  margin: 10px auto 40px;
+  color: #555;
+  font-size: 1.1rem;
+}
+
+.timeline {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 25px;
+}
+
+.edu-card {
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  max-width: 700px;
+  padding: 25px;
+  text-align: left;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.edu-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+.edu-card h3 {
+  color: #0a58ca;
+  margin-bottom: 5px;
+}
+
+.edu-card .school {
+  font-weight: bold;
+  color: #333;
+  margin-bottom: 5px;
+}
+
+.edu-card .year {
+  color: #777;
+  font-style: italic;
+  margin-bottom: 10px;
+}
+
+.edu-card .desc {
+  color: #555;
+  line-height: 1.6;
+}
+
+.back-btn {
+  margin-top: 50px;
+}
+
+.back-btn a {
+  text-decoration: none;
+  background: #0a58ca;
+  color: white;
+  padding: 12px 24px;
+  border-radius: 8px;
+  transition: background 0.3s;
+}
+
+.back-btn a:hover {
+  background: #084298;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  background: #0a58ca;
+  color: white;
+  padding: 20px;
+  margin-top: 60px;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  header {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  nav {
+    margin-top: 10px;
+  }
+
+  .edu-card {
+    padding: 20px;
+    width: 90%;
+  }
+}
